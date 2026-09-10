@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Clone workspace artifacts (should live in the target project, never here)
+RECON/
+assets/
+.od-skills/
+NOTES.md
+TEARDOWN.md
+CLONE_REPORT.md
+CLONE_AUDIT.md
+REPLACE_GUIDE.md
+design-dna.json
