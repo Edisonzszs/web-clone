@@ -94,9 +94,6 @@ git clone https://github.com/Edisonzszs/web-clone.git ~/.claude/skills/web-clone
 - 别把"GitHub 上是公开的"等同于 MIT，核实到底。
 - 忠实复刻阶段会落地原站真图、真字体、真品牌色；**上线前必须按 `NOTES.md` 的"部署前须替换清单"替换掉受版权/商标保护的素材**。
 
-## 致谢与许可
-
-原作者 **Jane ([@xiaoerzhan](https://github.com/xiaoerzhan) / 小耳)**，沉淀自其 website-clones 克隆中枢。
-本仓库按 MIT 协议转发布，保留原 LICENSE 与署名。
+## 许可
 
 MIT License — 详见 [LICENSE](LICENSE)。
