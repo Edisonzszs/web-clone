@@ -1,0 +1,7 @@
+# Composition patch for the web-clone skill bundle. Mounted when a profile
+# lists this bundle (`dsh plugin add Edisonzszs/web-clone`). The row
+# references this package by name so Node module resolution finds index.js,
+# which registers the bundled web-clone skill provider.
+- insert:
+    - id: web-clone
+      name: web-clone

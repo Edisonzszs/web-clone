@@ -1,0 +1,40 @@
+{
+  "name": "web-clone",
+  "version": "1.6.1",
+  "description": "Website cloning methodology skill for DeepSeek Harness: a real-source-first decision tree across static / React-Vue-Next / WebGL-Canvas sites, with CDP-driven recon, asset harvesting and pixel-diff audit scripts.",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "SKILL.md",
+    "references",
+    "scripts",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "skill",
+    "web-clone",
+    "clone-website",
+    "reverse-engineering"
+  ],
+  "author": "sheng zhao (@Edisonzszs)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Edisonzszs/web-clone.git"
+  },
+  "homepage": "https://github.com/Edisonzszs/web-clone#readme",
+  "bugs": {
+    "url": "https://github.com/Edisonzszs/web-clone/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

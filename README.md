@@ -27,6 +27,15 @@ reproduce site、还原某个网页效果、把这个站搬下来改成我的、
 
 ## 安装
 
+### DeepSeek Harness（DSH）
+
+```bash
+dsh plugin add Edisonzszs/web-clone
+```
+
+安装后本仓库作为 `dsh.bundle` 插件挂载，skill 以 `web-clone` 名称进入会话技能目录；
+`references/` 与 `scripts/` 随插件分发，按技能正文中的相对路径调用。
+
 ### Claude Code
 
 ```bash
