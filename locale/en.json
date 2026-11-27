@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Web clone",
+    "description": "Adds the web-clone skill to the session catalog. Say 复刻网站, clone website or 仿站 to load a real-source-first decision tree for reproducing static sites, React/Vue/Next content sites and WebGL/Canvas-heavy fronts, with 13 zero-dependency Node scripts for CDP browser recon, asset/font harvesting, route crawling, sourcemap hunting and pixel-diff auditing. The skill registers only when you invoke it; it reads no keys and makes no network calls on its own. Turning it off removes the skill from the catalog."
+  }
+}

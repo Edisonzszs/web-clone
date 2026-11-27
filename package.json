@@ -1,12 +1,21 @@
 {
-  "name": "web-clone",
-  "version": "1.6.1",
+  "name": "dsh-web-clone",
+  "version": "1.7.0",
   "description": "Website cloning methodology skill for DeepSeek Harness: a real-source-first decision tree across static / React-Vue-Next / WebGL-Canvas sites, with CDP-driven recon, asset harvesting and pixel-diff audit scripts.",
   "type": "module",
   "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
   "files": [
     "index.js",
     "cordis.patch.yml",
+    "locale",
+    "icon.svg",
     "SKILL.md",
     "references",
     "scripts",
@@ -31,6 +40,9 @@
   "homepage": "https://github.com/Edisonzszs/web-clone#readme",
   "bugs": {
     "url": "https://github.com/Edisonzszs/web-clone/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "dsh": {
     "bundle": {

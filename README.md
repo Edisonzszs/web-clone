@@ -30,6 +30,10 @@ reproduce site、还原某个网页效果、把这个站搬下来改成我的、
 ### DeepSeek Harness（DSH）
 
 ```bash
+# 推荐：npm 预构建包，安装无需构建审批
+dsh plugin add dsh-web-clone
+
+# 或从 GitHub 源码安装
 dsh plugin add Edisonzszs/web-clone
 ```
 

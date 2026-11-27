@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "网站复刻",
+    "description": "把 web-clone 技能加入会话技能目录。说「复刻网站」「clone website」或「仿站」即可加载一套以真源码为先的决策树，覆盖静态站、React/Vue/Next 内容站与 WebGL/Canvas 重前端站，并附带 13 个零依赖 Node 脚本（CDP 浏览器侦察、素材/字体抓取、路由爬取、source map 挖掘、像素 diff 审计）。技能只在被调用时注册；它不读取任何密钥，自身也不发起网络请求。关闭后技能从目录中移除。"
+  }
+}
